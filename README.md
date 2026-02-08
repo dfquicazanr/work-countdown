@@ -1,27 +1,45 @@
-# WorkCountdown
+# Kindle 3rd Gen Keyboard Jailbreak Guide
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 12.0.4.
+This repository contains a comprehensive guide for jailbreaking the Kindle 3rd Generation (Kindle Keyboard) using the WinterBreak method.
 
-## Development server
+## 📖 Documentation
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The app will automatically reload if you change any of the source files.
+**[→ Read the Complete Jailbreak Guide](KINDLE_JAILBREAK_GUIDE.md)**
 
-## Code scaffolding
+The guide covers:
+- ✅ Complete step-by-step instructions
+- ✅ Prerequisites and requirements
+- ✅ WinterBreak installation process
+- ✅ Troubleshooting common issues
+- ✅ Post-jailbreak setup (KUAL, extensions)
+- ✅ Safety warnings and best practices
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+## 🎯 Quick Overview
 
-## Build
+The WinterBreak method is used to jailbreak Kindle 3rd Generation devices (Kindle Keyboard). This process:
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+1. Enables diagnostics mode on your Kindle
+2. Installs the jailbreak software
+3. Unlocks your Kindle for custom modifications
+4. Allows installation of custom screensavers, fonts, and applications
 
-## Running unit tests
+## ⚠️ Important Warnings
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+- Jailbreaking may void your warranty
+- Back up your content before starting
+- Firmware updates may remove the jailbreak
+- Follow the guide carefully and completely
 
-## Running end-to-end tests
+## 🔗 Resources
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+- **WinterBreak Official:** [kindlemodding.org/jailbreaking/WinterBreak/](https://kindlemodding.org/jailbreaking/WinterBreak/)
+- **KUAL (Application Launcher):** Available on kindlemodding.org
+- **Community Support:** MobileRead Forums - Kindle Developer's Corner
 
-## Further help
+## 📝 License
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+This guide is for educational purposes only. Use at your own risk.
+
+---
+
+**Getting Started?** → [Open the Complete Guide](KINDLE_JAILBREAK_GUIDE.md)
