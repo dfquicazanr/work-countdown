@@ -1,27 +1,37 @@
-# WorkCountdown
+# Kindle 3rd Generation Jailbreak Guide
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 12.0.4.
+This repository contains comprehensive documentation for jailbreaking the Kindle 3rd Generation (Keyboard model) using the WinterBreak method.
 
-## Development server
+## 📖 Documentation
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The app will automatically reload if you change any of the source files.
+See **[KINDLE_JAILBREAK_GUIDE.md](KINDLE_JAILBREAK_GUIDE.md)** for the complete step-by-step jailbreak instructions.
 
-## Code scaffolding
+## 🚀 Quick Start
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+The guide covers:
+- Prerequisites and compatibility check
+- Step-by-step WinterBreak jailbreak process
+- Verification methods
+- Troubleshooting common issues
+- Post-jailbreak customization options
 
-## Build
+## ⚠️ Important
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+- This is for **Kindle 3rd Generation (Keyboard)** models only
+- Jailbreaking voids your warranty
+- Proceed at your own risk
+- Always backup your documents before starting
 
-## Running unit tests
+## 📚 Resources
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+- **KindleModding.org:** [https://kindlemodding.org/](https://kindlemodding.org/)
+- **WinterBreak Method:** [https://kindlemodding.org/jailbreaking/WinterBreak/](https://kindlemodding.org/jailbreaking/WinterBreak/)
+- **MobileRead Forums:** [https://www.mobileread.com/forums/](https://www.mobileread.com/forums/)
 
-## Running end-to-end tests
+## 📄 License
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+This guide is provided for educational purposes only.
 
-## Further help
+---
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+*Note: This repository previously contained an Angular WorkCountdown project. The original Angular code remains in the codebase but the primary focus is now the Kindle jailbreak documentation.*
